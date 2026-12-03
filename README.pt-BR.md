@@ -2,17 +2,13 @@
 
 **Programação Competitiva · Estruturas de Dados e Algoritmos** **· Engenharia Backend**
 
-[Codeforces](https://codeforces.com/profile/maltta900) · [LinkedIn](https://www.linkedin.com/in/leonardomaltta/)
+[Codeforces](https://codeforces.com/profile) · [LinkedIn](https://www.linkedin.com/in/leonardomaltta/)
 
 ---
 
 ### Sobre mim
 
 Sou **estudante de Ciência da Computação no CIn-UFPE**, atualmente focado em **programação competitiva** e **engenharia backend**.
-
-#### Codeforces
-
-[![Estatísticas do Codeforces](https://codeforces-stats-vlx.vercel.app/api/card?username=maltta900&theme=dark)](https://codeforces.com/profile/maltta900)
 
 ### Engenharia de Software
 
