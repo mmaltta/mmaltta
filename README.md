@@ -10,10 +10,6 @@
 
 I'm a **Computer Science student at CIn-UFPE**, currently focused on **competitive programming** and **backend engineering.**
 
-#### Codeforces
-
-[![Codeforces Stats](https://codeforces-stats-vlx.vercel.app/api/card?username=maltta900&theme=dark)](https://codeforces.com/profile/maltta900)
-
 ### Software Engineering
 
 **Backend:** Java, Spring Boot, APIs, and software architecture.  
