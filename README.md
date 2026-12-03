@@ -2,7 +2,7 @@
 
 **Competitive Programming · DSA** **· Backend Engineering**
 
-[Codeforces](https://codeforces.com/profile/maltta900) · [LinkedIn](https://www.linkedin.com/in/leonardomaltta/)
+[Codeforces](https://codeforces.com/profile/) · [LinkedIn](https://www.linkedin.com/in/leonardomaltta/)
 
 ---
 
