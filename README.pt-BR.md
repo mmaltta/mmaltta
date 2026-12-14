@@ -2,7 +2,7 @@
 
 **Programação Competitiva · Estruturas de Dados e Algoritmos** **· Engenharia Backend**
 
-[Codeforces](https://codeforces.com/profile) · [LinkedIn](https://www.linkedin.com/in/leonardomaltta/)
+[Codeforces](https://codeforces.com/profile/mmaltta) · [LinkedIn](https://www.linkedin.com/in/leonardomaltta/)
 
 ---
 
