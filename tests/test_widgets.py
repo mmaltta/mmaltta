@@ -90,6 +90,24 @@ class Widgets(unittest.TestCase):
                 peak_marker = dropped.find('{*}circle[@stroke="#ff4c59"]')
                 self.assertEqual(peak_marker.get('cy'), curve[-2].split(',')[1])
 
+    def test_count_fallback(self):
+        def row(time, index, verdict='OK'):
+            return dict(creationTimeSeconds=time, problem=dict(contestId=42, index=index), verdict=verdict)
+
+        before, after = 1700000000, 1800000000
+        data = [row(before, 'A'), row(after, 'A'), row(after, 'B'),
+                row(after, 'B'), row(after, 'C', 'WRONG_ANSWER')]
+        cf.submission_stats.cache_clear()
+        self.addCleanup(cf.submission_stats.cache_clear)
+        with TemporaryDirectory() as tmp, patch.object(cf, 'ASSETS', Path(tmp)), \
+                patch.object(cf, 'api', return_value=data) as api, \
+                patch.object(cf, 'total_solved', side_effect=[OSError(), 111, OSError()]):
+            cf.save('solved', w.solved(105))
+            self.assertIn('106 problems solved', cf.solved_card())
+            cf.update_solved()
+            self.assertIn('111 problems solved', cf.solved_card())
+            self.assertEqual(api.call_count, 1)
+
     def test_stats(self):
         parser = cf.ProfileStats()
         parser.feed('<div>105 problems</div><div>solved for all time</div>23 problems solved for the last month')
@@ -116,7 +134,9 @@ class Widgets(unittest.TestCase):
         time = int(datetime(2026, 12, 23, 2, tzinfo=cf.ZoneInfo('UTC')).timestamp())
         row = dict(creationTimeSeconds=time)
         with patch.object(cf, 'api', side_effect=[[row]*1000, [row]]) as api:
-            active = cf.active_dates(today)
+            cf.submission_stats.cache_clear()
+            active = cf.submission_stats()[0]
+            cf.submission_stats.cache_clear()
             self.assertEqual(api.call_count, 2)
         self.assertEqual(len(active), 18)
         self.assertNotIn(today, active)

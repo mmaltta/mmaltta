@@ -2,7 +2,8 @@ import base64
 import json
 import re
 import time
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
+from functools import cache
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import URLError
@@ -73,14 +74,16 @@ class ProfileStats(HTMLParser):
 
 def total_solved():
     parser = ProfileStats()
-    parser.feed(read(f'https://codeforces.com/profile/{HANDLE}?locale=en').decode())
+    parser.feed(read(f'https://codeforces.com/profile/{HANDLE}').decode())
     return parser.total()
 
 
-def active_dates(today):
-    cutoff = today - timedelta(days=370)
-    # These dates are visible in the original calendar, including non-public activity.
+@cache
+def submission_stats():
+    # The profile includes activity outside the public submission feed.
     days = {date(2026, 12, d) for d in range(5, 23)}
+    snapshot = datetime(2026, 12, 23, 12, 22, 58, tzinfo=ZONE).timestamp()
+    accepted, at_snapshot = set(), set()
     page_size = 1000
     offset = 1
     while True:
@@ -88,13 +91,43 @@ def active_dates(today):
         if not rows and offset == 1:
             raise ValueError('Empty submission history')
         for row in rows:
-            day = datetime.fromtimestamp(row['creationTimeSeconds'], ZONE).date()
-            if day < cutoff:
-                return days
-            days.add(day)
+            timestamp = row['creationTimeSeconds']
+            days.add(datetime.fromtimestamp(timestamp, ZONE).date())
+            if row.get('verdict') != 'OK':
+                continue
+            problem = row['problem']
+            source = problem.get('contestId') or problem.get('problemsetName')
+            key = (source, problem['index'] if source else problem['name'])
+            accepted.add(key)
+            if timestamp <= snapshot:
+                at_snapshot.add(key)
         if len(rows) < page_size:
-            return days
+            break
         offset += page_size
+    return days, len(accepted), len(at_snapshot)
+
+
+def solved_card():
+    try:
+        count = total_solved()
+    except ERRORS as error:
+        _, public, initial = submission_stats()
+        if not initial:
+            raise ValueError('Missing historical submissions') from error
+        # Use the last verified gap, or the 105 solves in the original profile.
+        previous = (ASSETS / 'solved.svg').read_text(encoding='utf-8')
+        match = re.search(r'<!-- profile-offset: (\d+) -->', previous)
+        gap = int(match[1]) if match else max(0, 105 - initial)
+        count = public + gap
+        print(f'Profile unavailable ({error}). Using {public} distinct public solves + {gap} from the profile.')
+    else:
+        print(f'Codeforces profile reports {count} problems solved.')
+        try:
+            _, public, _ = submission_stats()
+        except ERRORS:
+            return solved(count)
+        gap = max(0, count - public)
+    return solved(count).replace('</svg>', f'<!-- profile-offset: {gap} -->\n</svg>')
 
 
 def update_rating():
@@ -118,11 +151,11 @@ def save(name, value):
 
 def update_activity():
     today = datetime.now(ZONE).date()
-    save('activity', activity(active_dates(today), today))
+    save('activity', activity(submission_stats()[0], today))
 
 
 def update_solved():
-    save('solved', solved(total_solved()))
+    save('solved', solved_card())
 
 
 if __name__ == '__main__':
