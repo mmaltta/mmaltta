@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.4" height="216" viewBox="0 0 258.4 216" font-family="Arial, Helvetica, sans-serif">
-<title>112 problems solved · 12% of this hundred · Next milestone 200</title>
+<title>113 problems solved · 13% of this hundred · Next milestone 200</title>
 <defs><linearGradient id="solved-bg" x2="0.85" y2="1">
 <stop stop-color="#111d30"/><stop offset="1" stop-color="#0c1422"/>
 </linearGradient></defs>
@@ -18,7 +18,7 @@
 <path d="M70.76,153.53L62.41,156.89" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M69.69,150.68L61.19,153.64" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M68.76,147.79L60.13,150.33" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
-<path d="M67.98,144.85L59.23,146.97" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
+<path d="M67.98,144.85L59.23,146.97" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M67.33,141.88L58.49,143.58" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M66.83,138.89L57.92,140.16" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M66.47,135.87L57.51,136.71" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
@@ -106,7 +106,7 @@
 <path d="M176.55,171.56L183.31,177.49" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M174.49,173.79L180.96,180.05" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M172.33,175.93L178.49,182.49" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
-<text x="129.2" y="142" font-size="36" fill="#f0f5fc" font-weight="700" text-anchor="middle">112</text>
+<text x="129.2" y="142" font-size="36" fill="#f0f5fc" font-weight="700" text-anchor="middle">113</text>
 <text x="129.2" y="189" font-size="14" fill="#a5b6cc" font-weight="400" text-anchor="middle">Next · 200</text>
 <!-- profile-offset: 19 -->
 </svg>
