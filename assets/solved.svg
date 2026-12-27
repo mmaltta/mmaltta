@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.4" height="216" viewBox="0 0 258.4 216" font-family="Arial, Helvetica, sans-serif">
-<title>117 problems solved · 17% of this hundred · Next milestone 200</title>
+<title>121 problems solved · 21% of this hundred · Next milestone 200</title>
 <defs><linearGradient id="solved-bg" x2="0.85" y2="1">
 <stop stop-color="#111d30"/><stop offset="1" stop-color="#0c1422"/>
 </linearGradient></defs>
@@ -23,10 +23,10 @@
 <path d="M66.83,138.89L57.92,140.16" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M66.47,135.87L57.51,136.71" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M66.26,132.84L57.27,133.24" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
-<path d="M66.20,129.80L57.20,129.77" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
-<path d="M66.28,126.76L57.30,126.30" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
-<path d="M66.51,123.73L57.56,122.84" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
-<path d="M66.89,120.72L57.99,119.39" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
+<path d="M66.20,129.80L57.20,129.77" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
+<path d="M66.28,126.76L57.30,126.30" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
+<path d="M66.51,123.73L57.56,122.84" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
+<path d="M66.89,120.72L57.99,119.39" stroke="#56df9e" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M67.41,117.72L58.58,115.97" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M68.07,114.76L59.34,112.58" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M68.88,111.83L60.26,109.23" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
@@ -106,7 +106,7 @@
 <path d="M176.55,171.56L183.31,177.49" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M174.49,173.79L180.96,180.05" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
 <path d="M172.33,175.93L178.49,182.49" stroke="#304159" stroke-width="1.85" stroke-linecap="round"/>
-<text x="129.2" y="142" font-size="36" fill="#f0f5fc" font-weight="700" text-anchor="middle">117</text>
+<text x="129.2" y="142" font-size="36" fill="#f0f5fc" font-weight="700" text-anchor="middle">121</text>
 <text x="129.2" y="189" font-size="14" fill="#a5b6cc" font-weight="400" text-anchor="middle">Next · 200</text>
 <!-- profile-offset: 19 -->
 </svg>
