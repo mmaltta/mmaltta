@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="176" viewBox="0 0 760 176" font-family="Arial, Helvetica, sans-serif">
-<title>25 active days · 7 day streak</title>
+<title>25 active days · 0 day streak</title>
 <defs><linearGradient id="activity-bg" x2="0.85" y2="1">
 <stop stop-color="#111d30"/><stop offset="1" stop-color="#0c1422"/>
 </linearGradient></defs>
@@ -7,7 +7,7 @@
 <g transform="translate(22 18)" fill="none" stroke="#56df9e" stroke-width="1.7" stroke-linecap="round">
 <rect x="1" y="3" width="16" height="15" rx="3"/><path d="M5 1v4m8-4v4M1 8h16"/></g>
 <text x="51" y="33" font-size="17" fill="#f0f5fc" font-weight="700" text-anchor="start">Codeforces activity</text>
-<text x="738" y="33" font-size="15" fill="#56df9e" font-weight="700" text-anchor="end">7 days in a row</text>
+<text x="738" y="33" font-size="15" fill="#a5b6cc" font-weight="700" text-anchor="end">No current streak</text>
 <text x="21" y="91.85" font-size="12" fill="#a5b6cc" font-weight="400" text-anchor="start">Mon</text>
 <text x="21" y="117.55" font-size="12" fill="#a5b6cc" font-weight="400" text-anchor="start">Wed</text>
 <text x="21" y="143.25" font-size="12" fill="#a5b6cc" font-weight="400" text-anchor="start">Fri</text>
@@ -392,4 +392,5 @@
 <rect x="727.2" y="94.7" width="10.6" height="10.6" rx="2" fill="#36cb80"/>
 <rect x="727.2" y="107.55" width="10.6" height="10.6" rx="2" fill="#36cb80"/>
 <rect x="727.2" y="120.4" width="10.6" height="10.6" rx="2" fill="#233146"/>
+<rect x="727.2" y="133.25" width="10.6" height="10.6" rx="2" fill="#233146"/>
 </svg>
